@@ -1,0 +1,316 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#080808">
+    <meta name="description" content="SGRY-CLIPS AI Video Clipping Studio">
+
+    <title>SGRY-CLIPS | AI Video Clipping Studio</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+        SGRY<span>-CLIPS</span>
+        <small>AI</small>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="#features">Features</a>
+        <a href="#workflow">How It Works</a>
+        <a href="login.html">Login</a>
+    </nav>
+
+    <div class="nav-actions">
+        <a href="login.html" class="login-btn">Sign In</a>
+        <a href="register.html" class="nav-cta">
+            Get Started ↗
+        </a>
+    </div>
+
+    <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation">
+        ☰
+    </button>
+
+</header>
+
+<main>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+    <div class="hero-badge">
+        <span class="dot"></span>
+        YOUR AI VIDEO CLIPPING STUDIO
+    </div>
+
+    <h1>
+        Turn Long Videos
+        <br>
+        Into <span>Short Moments.</span>
+    </h1>
+
+    <p class="hero-description">
+        Transform original long videos into 10 engaging
+        short clips. Smart AI highlights, automatic subtitles
+        and professional HD exports.
+    </p>
+
+    <div class="hero-buttons">
+
+        <a href="register.html" class="primary-btn">
+            Start Creating <span>→</span>
+        </a>
+
+        <a href="#workflow" class="secondary-btn">
+            Explore Platform
+        </a>
+
+    </div>
+
+    <div class="hero-stats">
+
+        <div class="stat">
+            <h3>10</h3>
+            <p>Clips per video</p>
+        </div>
+
+        <div class="stat">
+            <h3>30-45s</h3>
+            <p>Clip duration</p>
+        </div>
+
+        <div class="stat">
+            <h3>1080p</h3>
+            <p>HD export target</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- VIDEO WORKSPACE -->
+
+<section class="workspace">
+
+    <div class="workspace-heading">
+
+        <div>
+            <span class="section-label">
+                AI WORKSPACE
+            </span>
+
+            <h2>Create Your First Clips</h2>
+        </div>
+
+        <span class="status">
+            ● READY
+        </span>
+
+    </div>
+
+    <div class="input-card">
+
+        <label for="videoUrl">
+            Paste your authorized video URL
+        </label>
+
+        <div class="url-input">
+
+            <span class="url-icon">↗</span>
+
+            <input
+                type="url"
+                id="videoUrl"
+                placeholder="https://youtube.com/watch?v=..."
+            >
+
+            <button type="button" id="pasteBtn">
+                Paste
+            </button>
+
+        </div>
+
+        <div class="input-options">
+
+            <span>✦ 10 Clips</span>
+            <span>◷ 30-45 Seconds</span>
+            <span>HD 1080p</span>
+
+        </div>
+
+        <button
+            type="button"
+            id="generateBtn"
+            class="generate-btn">
+
+            Start AI Processing →
+        </button>
+
+        <p class="input-note">
+            Process only videos you own or have permission to use.
+            URL processing requires supported authorized access.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- FEATURES -->
+
+<section class="features" id="features">
+
+    <div class="section-heading">
+
+        <span class="section-label">
+            POWERFUL FEATURES
+        </span>
+
+        <h2>
+            Everything You Need.
+            <br>
+            <span>One Studio.</span>
+        </h2>
+
+    </div>
+
+    <div class="feature-grid">
+
+        <article class="feature-card">
+            <div class="feature-icon">✂</div>
+            <h3>Smart AI Clipping</h3>
+            <p>
+                AI identifies interesting moments from
+                your original video.
+            </p>
+        </article>
+
+        <article class="feature-card">
+            <div class="feature-icon">CC</div>
+            <h3>Automatic Subtitles</h3>
+            <p>
+                Generate synchronized subtitles
+                using the original video voice.
+            </p>
+        </article>
+
+        <article class="feature-card">
+            <div class="feature-icon">✧</div>
+            <h3>AI Captions</h3>
+            <p>
+                Generate relevant captions and
+                hashtags from video content.
+            </p>
+        </article>
+
+        <article class="feature-card">
+            <div class="feature-icon">HD</div>
+            <h3>HD Video Export</h3>
+            <p>
+                Export actual video clips in
+                high-quality MP4 format.
+            </p>
+        </article>
+
+        <article class="feature-card">
+            <div class="feature-icon">▣</div>
+            <h3>Vertical Reframing</h3>
+            <p>
+                Prepare 9:16 videos for YouTube
+                Shorts and Facebook Reels.
+            </p>
+        </article>
+
+        <article class="feature-card">
+            <div class="feature-icon">文</div>
+            <h3>Hindi + English</h3>
+            <p>
+                Support Hindi and English voice
+                transcription and captions.
+            </p>
+        </article>
+
+    </div>
+
+</section>
+
+<!-- WORKFLOW -->
+
+<section class="workflow" id="workflow">
+
+    <div class="section-heading">
+
+        <span class="section-label">
+            SIMPLE WORKFLOW
+        </span>
+
+        <h2>
+            From Original Video
+            <br>
+            <span>To Short Clips.</span>
+        </h2>
+
+    </div>
+
+    <div class="steps">
+
+        <article class="step">
+            <span>01</span>
+            <h3>Add Video</h3>
+            <p>Upload your video or provide an authorized source.</p>
+        </article>
+
+        <article class="step">
+            <span>02</span>
+            <h3>AI Analysis</h3>
+            <p>Analyse original speech and interesting moments.</p>
+        </article>
+
+        <article class="step">
+            <span>03</span>
+            <h3>Generate Clips</h3>
+            <p>Cut 10 short clips from the original video.</p>
+        </article>
+
+        <article class="step">
+            <span>04</span>
+            <h3>Download</h3>
+            <p>Review and download your finished clips.</p>
+        </article>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <a href="index.html" class="logo">
+        SGRY<span>-CLIPS</span>
+        <small>AI</small>
+    </a>
+
+    <p>
+        © 2026 SGRY-CLIPS. All rights reserved.
+    </p>
+
+    <span>Built for creators.</span>
+
+</footer>
+
+</main>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
