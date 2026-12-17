@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | SGRY-CLIPS</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        body {
+            min-height: 100vh;
+            background: #080808;
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .login-wrapper {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 50px 20px;
+        }
+
+        .login-card {
+            width: 100%;
+            max-width: 430px;
+            padding: 40px;
+            background: #111;
+            border: 1px solid #292929;
+            border-radius: 16px;
+        }
+
+        .login-card h1 {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .login-card p {
+            color: #999;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        .login-card label {
+            display: block;
+            margin: 18px 0 9px;
+            font-size: 14px;
+            color: #ddd;
+        }
+
+        .login-card input {
+            width: 100%;
+            padding: 14px;
+            background: #080808;
+            border: 1px solid #333;
+            border-radius: 8px;
+            color: white;
+            outline: none;
+        }
+
+        .login-card input:focus {
+            border-color: #aaa;
+        }
+
+        .login-btn {
+            width: 100%;
+            padding: 15px;
+            margin-top: 25px;
+            background: #fff;
+            color: #000;
+            border: none;
+            border-radius: 8px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .login-footer {
+            text-align: center;
+            margin-top: 25px;
+            color: #999;
+            font-size: 14px;
+        }
+
+        .login-footer a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .back-home {
+            display: block;
+            text-align: center;
+            margin-top: 25px;
+            color: #888;
+            text-decoration: none;
+            font-size: 13px;
+        }
+
+        @media (max-width: 480px) {
+            .login-card {
+                padding: 28px 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login-wrapper">
+        <div class="login-card">
+
+            <h2 style="letter-spacing: 3px;">SGRY-CLIPS</h2>
+            <br>
+
+            <h1>Welcome Back</h1>
+            <p>Login to access your video clipping workspace.</p>
+
+            <form id="loginForm">
+
+                <label for="email">Email Address</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter your password"
+                    required
+                >
+
+                <button type="submit" class="login-btn">
+                    Login to Account
+                </button>
+
+            </form>
+
+            <div class="login-footer">
+                Don't have an account?
+                <a href="register.html">Create Account</a>
+            </div>
+
+            <a href="index.html" class="back-home">
+                ← Back to Home
+            </a>
+
+        </div>
+    </div>
+
+    <script>
+        document.getElementById("loginForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+            alert("Login system will be connected to the backend in a later step.");
+        });
+    </script>
+
+</body>
+</html>
