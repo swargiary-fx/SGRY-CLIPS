@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account | SGRY-CLIPS</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        body {
+            min-height: 100vh;
+            background: #080808;
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .register-wrapper {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+        }
+
+        .register-card {
+            width: 100%;
+            max-width: 450px;
+            padding: 40px;
+            background: #111;
+            border: 1px solid #292929;
+            border-radius: 16px;
+        }
+
+        .register-card h1 {
+            font-size: 30px;
+            margin: 15px 0 10px;
+        }
+
+        .register-card p {
+            color: #999;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+
+        .register-card label {
+            display: block;
+            margin: 16px 0 8px;
+            font-size: 14px;
+            color: #ddd;
+        }
+
+        .register-card input {
+            width: 100%;
+            padding: 14px;
+            background: #080808;
+            border: 1px solid #333;
+            border-radius: 8px;
+            color: white;
+            outline: none;
+        }
+
+        .register-card input:focus {
+            border-color: #aaa;
+        }
+
+        .register-btn {
+            width: 100%;
+            padding: 15px;
+            margin-top: 25px;
+            background: white;
+            color: black;
+            border: none;
+            border-radius: 8px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .register-footer {
+            text-align: center;
+            margin-top: 25px;
+            color: #999;
+            font-size: 14px;
+        }
+
+        .register-footer a,
+        .back-home {
+            color: white;
+            text-decoration: none;
+        }
+
+        .back-home {
+            display: block;
+            text-align: center;
+            margin-top: 22px;
+            color: #888;
+            font-size: 13px;
+        }
+
+        @media (max-width: 480px) {
+            .register-card {
+                padding: 28px 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="register-wrapper">
+        <div class="register-card">
+
+            <h2 style="letter-spacing: 3px;">SGRY-CLIPS</h2>
+
+            <h1>Create Account</h1>
+            <p>Create your account and start making short video clips.</p>
+
+            <form id="registerForm">
+
+                <label for="name">Full Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter your full name"
+                    required
+                >
+
+                <label for="email">Email Address</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Create a password"
+                    minlength="8"
+                    required
+                >
+
+                <label for="confirmPassword">Confirm Password</label>
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    placeholder="Confirm your password"
+                    minlength="8"
+                    required
+                >
+
+                <button type="submit" class="register-btn">
+                    Create Account
+                </button>
+
+            </form>
+
+            <div class="register-footer">
+                Already have an account?
+                <a href="login.html">Login</a>
+            </div>
+
+            <a href="index.html" class="back-home">
+                ← Back to Home
+            </a>
+
+        </div>
+    </main>
+
+    <script>
+        document.getElementById("registerForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            const password = document.getElementById("password").value;
+            const confirmPassword = document.getElementById("confirmPassword").value;
+
+            if (password !== confirmPassword) {
+                alert("Passwords do not match!");
+                return;
+            }
+
+            alert("Registration form is ready. Backend connection will be added later.");
+        });
+    </script>
+
+</body>
+</html>
