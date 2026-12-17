@@ -1,0 +1,233 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing | SGRY-CLIPS</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        body {
+            background: #080808;
+            color: #fff;
+            min-height: 100vh;
+        }
+
+        .pricing-container {
+            max-width: 1150px;
+            margin: auto;
+            padding: 45px 22px 70px;
+        }
+
+        .pricing-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 75px;
+        }
+
+        .brand {
+            font-size: 22px;
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        .pricing-nav a {
+            color: #ccc;
+            text-decoration: none;
+        }
+
+        .heading {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .heading h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .heading p {
+            color: #999;
+            line-height: 1.7;
+        }
+
+        .plans {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .plan {
+            background: #111;
+            border: 1px solid #303030;
+            border-radius: 14px;
+            padding: 30px 25px;
+        }
+
+        .plan.featured {
+            border-color: #aaa;
+        }
+
+        .plan h2 {
+            font-size: 21px;
+            margin-bottom: 12px;
+        }
+
+        .plan .description {
+            color: #999;
+            font-size: 14px;
+            min-height: 42px;
+            line-height: 1.5;
+        }
+
+        .price {
+            font-size: 36px;
+            font-weight: 800;
+            margin: 25px 0;
+        }
+
+        .price span {
+            font-size: 14px;
+            color: #888;
+            font-weight: 400;
+        }
+
+        .plan ul {
+            list-style: none;
+            padding: 0;
+            margin: 25px 0;
+        }
+
+        .plan li {
+            padding: 11px 0;
+            color: #bbb;
+            border-bottom: 1px solid #252525;
+            font-size: 14px;
+        }
+
+        .plan-btn {
+            display: block;
+            width: 100%;
+            padding: 14px;
+            text-align: center;
+            text-decoration: none;
+            background: #fff;
+            color: #000;
+            border-radius: 7px;
+            font-weight: 700;
+        }
+
+        .featured .plan-btn {
+            background: #d5d5d5;
+        }
+
+        .note {
+            text-align: center;
+            margin-top: 35px;
+            color: #777;
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        @media(max-width: 800px) {
+            .plans {
+                grid-template-columns: 1fr;
+                max-width: 480px;
+                margin: auto;
+            }
+
+            .heading h1 {
+                font-size: 32px;
+            }
+
+            .pricing-nav {
+                margin-bottom: 50px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="pricing-container">
+
+    <nav class="pricing-nav">
+        <div class="brand">SGRY-CLIPS</div>
+        <a href="dashboard.html">← Dashboard</a>
+    </nav>
+
+    <header class="heading">
+        <h1>Simple Pricing</h1>
+        <p>
+            Choose a plan that works for your video clipping needs.
+            <br>
+            Start simple and upgrade when you need more.
+        </p>
+    </header>
+
+    <section class="plans">
+
+        <div class="plan">
+            <h2>Free</h2>
+            <p class="description">Explore the basic clipping experience.</p>
+
+            <div class="price">₹0 <span>/ month</span></div>
+
+            <ul>
+                <li>✓ 1 project to try</li>
+                <li>✓ Up to 10 clips per project</li>
+                <li>✓ Basic subtitles</li>
+                <li>✓ Standard export</li>
+                <li>✓ Hindi and English support</li>
+            </ul>
+
+            <a href="register.html" class="plan-btn">Get Started</a>
+        </div>
+
+        <div class="plan featured">
+            <h2>Pro</h2>
+            <p class="description">For regular content creators.</p>
+
+            <div class="price">Coming Soon</div>
+
+            <ul>
+                <li>✓ More video projects</li>
+                <li>✓ Up to 10 clips per project</li>
+                <li>✓ Advanced subtitles</li>
+                <li>✓ HD export options</li>
+                <li>✓ AI captions and hashtags</li>
+            </ul>
+
+            <a href="register.html" class="plan-btn">Join Now</a>
+        </div>
+
+        <div class="plan">
+            <h2>Business</h2>
+            <p class="description">For teams and professional workflows.</p>
+
+            <div class="price">Coming Soon</div>
+
+            <ul>
+                <li>✓ Team workspace</li>
+                <li>✓ Multiple projects</li>
+                <li>✓ Advanced editing tools</li>
+                <li>✓ HD clip downloads</li>
+                <li>✓ Priority processing</li>
+            </ul>
+
+            <a href="register.html" class="plan-btn">Contact Us</a>
+        </div>
+
+    </section>
+
+    <p class="note">
+        Subscription payments and plan limits will be connected
+        after backend and payment integration.
+    </p>
+
+</div>
+
+</body>
+</html>
